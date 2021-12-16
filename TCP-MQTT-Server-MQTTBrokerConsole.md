@@ -1,5 +1,3 @@
-# TCP MQTT Server MQTTBrokerConsole
-
 MQTTBrokerConsole是用一個TCP MQTT Server，不支援WebSocket
 
 MQTTBrokerConsole事實上非常簡單，只需要實作完MQTTChatHandler後在Program啟動就可以
