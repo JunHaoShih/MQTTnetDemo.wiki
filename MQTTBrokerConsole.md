@@ -20,9 +20,9 @@ MQTTBrokerConsole是用一個TCP MQTT Server，不支援WebSocket
 
 ---
 
-MQTTBrokerConsole事實上非常簡單，只需要實作完MQTTChatHandler後在Program啟動就可以
+MQTTBrokerConsole事實上非常簡單，只需要實作完MQTTChatService後在Program啟動就可以
 
-## MQTTChatHandler
+## MQTTChatService
 MqttServer要啟動，需要設定IMqttServerOptions以及IMqttServer本身，最後再用IMqttServer.StartAsync(IMqttServerOptions)即可，下面會依序講解IMqttServerOptions、IMqttServer要怎麼設定
 ### IMqttServerOptions設定
 IMqttServerOptions需要使用MqttServerOptionsBuilder來建立，建立方法如下
@@ -188,20 +188,20 @@ await mqttServer.StartAsync(serverOptions);
 到這裡server就大功告成了!
 
 ### 實作
-詳細實作方式請參閱[MQTTChatHandler.cs][MQTTChatHandler]
+詳細實作方式請參閱[MQTTChatService.cs][MQTTChatService]
 
 ## Program.cs
-只需在Main中呼叫MQTTChatHandler即可
+只需在Main中呼叫MQTTChatService即可
 ```csharp
 static void Main(string[] args)
 {
-    MQTTChatHandler mQTTHandler = new MQTTChatHandler();
+    MQTTChatService mQTTHandler = new MQTTChatService();
     mQTTHandler.Start();
 }
 ```
 ## 完整專案
 詳細實作方式請參閱[MQTTBrokerConsole][MQTTBrokerConsole]
 
-[MQTTChatHandler]: <https://github.com/JunHaoShih/MQTTnetDemo/blob/master/MQTTBrokerConsole/MQTT/MQTTChatHandler.cs>
+[MQTTChatService]: <https://github.com/JunHaoShih/MQTTnetDemo/blob/master/MQTTBrokerConsole/MQTT/MQTTChatService.cs>
 [MQTTBrokerConsole]: <https://github.com/JunHaoShih/MQTTnetDemo/tree/master/MQTTBrokerConsole>
 
