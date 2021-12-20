@@ -276,6 +276,7 @@ public class Program
 其中一點很重要的地方是，MQTT的WebSocket port走的跟http port相同，因為我們設定的http port是5000，所以MQTT WebSocket也是5000  
 若要看詳細實作方式，請參考[Program.cs][Program]
 
+---
 ## Startup.cs
 在Startup.cs內，我們將會初始化MQTT service  
 初始化會分二部分
@@ -354,6 +355,7 @@ public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
 到這裡，所有設定就大功告成了  
 若要看詳細實作方式，請參考[Startup.cs][Startup]
 
+---
 ## 連線URL
 本範例支援TCP與WebSocket二種連線，而二種連線的URL並不相同
 ### TCP
