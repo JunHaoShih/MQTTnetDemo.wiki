@@ -365,7 +365,7 @@ WebSocket: `ws://<YourIP>:5000/mqtt`
 而路由`/mqtt`是在Startup.cs中的Configure設定的
 
 
-  [MQTTBrokerConsole]: <https://github.com/joemccann/dillinger>
+  [MQTTBrokerConsole]: <https://github.com/JunHaoShih/MQTTnetDemo/tree/master/MQTTBrokerConsole>
   [MQTTChatService]: <https://github.com/JunHaoShih/MQTTnetDemo/blob/master/MQTTBrokerAspDotNetWebSocket/MQTT/MQTTChatService.cs>
   [Program]: <https://github.com/JunHaoShih/MQTTnetDemo/blob/master/MQTTBrokerAspDotNetWebSocket/Program.cs>
   [Startup]: <https://github.com/JunHaoShih/MQTTnetDemo/blob/master/MQTTBrokerAspDotNetWebSocket/Startup.cs>
