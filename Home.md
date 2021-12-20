@@ -5,7 +5,7 @@ Welcome to the MQTTnetDemo wiki!
 講解順序為
  - [MQTTBrokerConsole][MQTTBrokerConsole]
  - [MQTTBrokerAspDotNetWebSocket][MQTTBrokerAspDotNetWebSocket]
- - MQTTChatClient
+ - [MQTTChatClient][MQTTChatClient]
 
 首先會先講解支援TCP連線的聊天MQTT伺服器`MQTTBrokerConsole`  
 再來是同時支援TCP與WebSocket連線的Web聊天MQTT伺服器`MQTTBrokerAspDotNetWebSocket`  
@@ -14,3 +14,4 @@ Welcome to the MQTTnetDemo wiki!
 
   [MQTTBrokerConsole]: <https://github.com/JunHaoShih/MQTTnetDemo/wiki/MQTTBrokerConsole>
   [MQTTBrokerAspDotNetWebSocket]: <https://github.com/JunHaoShih/MQTTnetDemo/wiki/MQTTBrokerAspDotNetWebSocket>
+  [MQTTChatClient]: <https://github.com/JunHaoShih/MQTTnetDemo/wiki/MQTTChatClient>
