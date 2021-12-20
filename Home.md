@@ -1,5 +1,6 @@
 Welcome to the MQTTnetDemo wiki!
 
+PS: 本範例MQTTnet版本為`3.1.1`，而.NET版本為`.NET Core 3.1`  
 此Wiki將會一步一步帶您了解此Demo是如何用MQTTnet來實作MQTTClient、TCP Server與WebSocket Server
 
 講解順序為
