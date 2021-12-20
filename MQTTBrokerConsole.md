@@ -3,17 +3,14 @@ MQTTBrokerConsole是用一個TCP MQTT Server，不支援WebSocket
 ---
 ## NuGet
 以下是本專案使用的library
- - MQTTnet.AspNetCore
- - MQTTnet.Extensions.WebSocket4Net
+ - MQTTnet
  - NewtonSoft.Json
  - Autofac
  - AutoFac.Extensions.DependencyInjection
  - Microsoft.Data.Sqlite
 
-### MQTTnet.AspNetCore 與 MQTTnet.Extensions.WebSocket4Net
-相較於在Console上使用的`MQTTnet`，要在ASP.NET Core上架設MQTT Server，就必須使用`MQTTnet.AspNetCore`  
-但是這樣還不夠，因為只有`MQTTnet.AspNetCore`的話，他還是只支援TCP連線，  
-使用`MQTTnet.Extensions.WebSocket4Net`才有辦法讓Server使用WebSocket
+### MQTTnet
+這應該不用多作解釋了吧
 
 ### Autofac
 會使用Autofac只是單純我習慣了Autofac，你想要用其他Ioc Container也完全沒問題
