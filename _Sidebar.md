@@ -5,6 +5,6 @@
 # Client
 [MQTTChatClient][MQTTChatClient]
 
-  [MQTTBrokerConsole]: <https://github.com/JunHaoShih/MQTTnetDemo/wiki/TCP-MQTT-Server-MQTTBrokerConsole>
-  [MQTTBrokerAspDotNetWebSocket]: <https://github.com/JunHaoShih/MQTTnetDemo/wiki/(WebSocket-Server)-MQTTBrokerAspDotNetWebSocket>
+  [MQTTBrokerConsole]: <https://github.com/JunHaoShih/MQTTnetDemo/wiki/MQTTBrokerConsole>
+  [MQTTBrokerAspDotNetWebSocket]: <https://github.com/JunHaoShih/MQTTnetDemo/wiki/MQTTBrokerAspDotNetWebSocket>
   [MQTTChatClient]: <MQTTChatClient>
