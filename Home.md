@@ -12,5 +12,5 @@ Welcome to the MQTTnetDemo wiki!
 最後是可以用TCP與WebSocket連線的MQTT Client聊天室`MQTTChatClient`  
 其中`MQTTBrokerConsole`只支援TCP，而`MQTTBrokerAspDotNetWebSocket`支援TCP與WebSocket
 
-  [MQTTBrokerConsole]: <https://github.com/JunHaoShih/MQTTnetDemo/wiki/TCP-MQTT-Server-MQTTBrokerConsole>
-  [MQTTBrokerAspDotNetWebSocket]: <https://github.com/JunHaoShih/MQTTnetDemo/wiki/(WebSocket-Server)-MQTTBrokerAspDotNetWebSocket>
+  [MQTTBrokerConsole]: <https://github.com/JunHaoShih/MQTTnetDemo/wiki/MQTTBrokerConsole>
+  [MQTTBrokerAspDotNetWebSocket]: <https://github.com/JunHaoShih/MQTTnetDemo/wiki/MQTTBrokerAspDotNetWebSocket>
