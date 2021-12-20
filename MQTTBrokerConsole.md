@@ -199,9 +199,12 @@ static void Main(string[] args)
     mQTTHandler.Start();
 }
 ```
+不過因為我有用Autofac，所以是藉由Autofac來處理，詳細方法請見[Program.cs][Program]
+
 ## 完整專案
 詳細實作方式請參閱[MQTTBrokerConsole][MQTTBrokerConsole]
 
 [MQTTChatService]: <https://github.com/JunHaoShih/MQTTnetDemo/blob/master/MQTTBrokerConsole/MQTT/MQTTChatService.cs>
 [MQTTBrokerConsole]: <https://github.com/JunHaoShih/MQTTnetDemo/tree/master/MQTTBrokerConsole>
+[Program]: <https://github.com/JunHaoShih/MQTTnetDemo/blob/master/MQTTBrokerConsole/Program.cs>
 
