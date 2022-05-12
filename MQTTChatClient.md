@@ -147,7 +147,7 @@ await mqttClient.ConnectAsync(options);
 到這裡client就大功告成了!
 
 ### 實作
-詳細實作方式請參閱[MQTTChatClientHandler.cs][MQTTChatClientHandler]與[MainPresenter.cs][MainPresenter]
+詳細實作方式請參閱[MQTTChatClientHandler.cs][MQTTChatClientHandler]與[MqttService.cs][MqttService]
 
-[MQTTChatClientHandler]: </MQTTChatClient/MQTT/MQTTChatClientHandler.cs>
-[MainPresenter]: </MQTTChatClient/Presenter/MainPresenter.cs>
+[MQTTChatClientHandler]: <https://github.com/JunHaoShih/MQTTnetDemo/blob/master/MQTTChatClient/MQTT/MQTTChatClientHandler.cs>
+[MqttService]: <https://github.com/JunHaoShih/MQTTnetDemo/blob/master/MQTTChatClient/Service/MqttService.cs>
